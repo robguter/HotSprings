@@ -17,10 +17,15 @@
   $is_spanish = false;
   $url_param = $_GET['url'] ?? 'index';
 
-  // Base del sitio: '' en vivo (raíz del dominio), '/hotspringsllc/pubs' en local.
-  // Se calcula sola desde la ruta del script, así las redirecciones
-  // funcionan en los dos lados sin apuntar al dominio en vivo.
-  $base = rtrim(dirname($_SERVER['SCRIPT_NAME'] ?? '/index.php'), '/');
+  // URL base del sitio, calculada desde la petición misma (no fija).
+  // En vivo: https://tiendahotspringsllc.com
+  // En local hotsprings.local: http://hotsprings.local:8787
+  // En local sisterag: http://sisterag:8787/hotspringsllc/pubs
+  // Así ninguna redirección se escapa a otro dominio ni a un host inventado.
+  $scheme = (!empty($_SERVER['HTTPS']) && $_SERVER['HTTPS'] !== 'off') ? 'https' : 'http';
+  $host = $_SERVER['HTTP_HOST'] ?? 'tiendahotspringsllc.com';
+  $path_base = rtrim(dirname($_SERVER['SCRIPT_NAME'] ?? '/index.php'), '/');
+  $base = $scheme . '://' . $host . $path_base;
 
   // Canónica sin .php: /things-to-do-in-hot-springs.php -> 301 sin .php (también en /es/)
   if (substr($url_param, -4) === '.php') {
