@@ -10,19 +10,19 @@
             // Carousel cards: real Hot Springs photos already on the site.
             $imagenes_hotsprings = [
                 [
-                    "archivo" => "images/calle_central.webp",
+                    "archivo" => "/images/calle_central.webp",
                     "alt" => "Central Avenue in downtown Hot Springs",
                     "titulo" => "Central Avenue",
                     "descripcion" => "The historic core — bathhouses on one side, shops and galleries on the other."
                 ],
                 [
-                    "archivo" => "images/paseo_promenade.webp",
+                    "archivo" => "/images/paseo_promenade.webp",
                     "alt" => "The Grand Promenade walkway behind Bathhouse Row",
                     "titulo" => "Grand Promenade",
                     "descripcion" => "The half-mile brick walkway behind Bathhouse Row."
                 ],
                 [
-                    "archivo" => "images/torre_mirador.webp",
+                    "archivo" => "/images/torre_mirador.webp",
                     "alt" => "View over Hot Springs from the Mountain Tower",
                     "titulo" => "From above",
                     "descripcion" => "The city and the mountains from Hot Springs Mountain."
@@ -78,15 +78,15 @@
                 </div>
 
                 <div class="spring-panels">
-                    <div class="spring-panel" style="--panel-bg: linear-gradient(155deg, rgba(173, 109, 101, 0.05), rgba(120, 54, 43, 0.06)), url('images/calle_central.webp');">
+                    <div class="spring-panel" style="--panel-bg: linear-gradient(155deg, rgba(173, 109, 101, 0.05), rgba(120, 54, 43, 0.06)), url('/images/calle_central.webp');">
                         <h3>The Fordyce</h3>
                         <p>The largest and most ornate building on the row. It opened in 1915 and now serves as the park's visitor center and a free museum — three floors of bath halls, a gymnasium with wooden lifting clubs, a music room, and the men's bath hall under a stained-glass ceiling of mermaids. Open daily from 9 a.m. to 5 p.m. and costs nothing.</p>
                     </div>
-                    <div class="spring-panel" style="--panel-bg: linear-gradient(155deg, rgba(106, 178, 168, 0.05), rgba(31, 89, 81, 0.06)), url('images/paseo_promenade.webp');">
+                    <div class="spring-panel" style="--panel-bg: linear-gradient(155deg, rgba(106, 178, 168, 0.05), rgba(31, 89, 81, 0.06)), url('/images/paseo_promenade.webp');">
                         <h3>The Grand Promenade</h3>
                         <p>Behind Bathhouse Row runs the Grand Promenade, a half-mile brick walkway along the hillside. Shaded, quiet, and raised above the street, with views down over the bathhouses and the city. Stroller- and wheelchair-friendly, it connects to the park's trail network — about half an hour at a stroll.</p>
                     </div>
-                    <div class="spring-panel" style="--panel-bg: linear-gradient(155deg, rgba(215, 154, 62, 0.05), rgba(169, 106, 30, 0.06)), url('images/calle_central.webp');">
+                    <div class="spring-panel" style="--panel-bg: linear-gradient(155deg, rgba(215, 154, 62, 0.05), rgba(169, 106, 30, 0.06)), url('/images/calle_central.webp');">
                         <h3>Buckstaff, Quapaw, Superior</h3>
                         <p>As you walk north along the row, you will pass the Buckstaff, the only bathhouse in continuous operation since 1912 and still offering the traditional private bathing ritual, and the Quapaw, with modern public thermal pools. At the north end sits the Superior Bathhouse — now a brewery, the only brewery in a national park, brewing its beer with thermal spring water.</p>
                     </div>

@@ -10,19 +10,19 @@
             // Carousel cards: real Hot Springs photos already on the site.
             $imagenes_hotsprings = [
                 [
-                    "archivo" => "images/jardin_garvan.webp",
+                    "archivo" => "/images/jardin_garvan.webp",
                     "alt" => "Garvan Woodland Gardens and the Anthony Chapel",
                     "titulo" => "Garvan Woodland Gardens",
                     "descripcion" => "Gardens on Lake Hamilton, with a glass chapel in the woods."
                 ],
                 [
-                    "archivo" => "images/torre_mirador.webp",
+                    "archivo" => "/images/torre_mirador.webp",
                     "alt" => "Hot Springs Mountain Tower above the city",
                     "titulo" => "Hot Springs Mountain Tower",
                     "descripcion" => "Ride the elevator up for views over the Ouachita Mountains."
                 ],
                 [
-                    "archivo" => "images/paseo_promenade.webp",
+                    "archivo" => "/images/paseo_promenade.webp",
                     "alt" => "The Grand Promenade brick walkway behind Bathhouse Row",
                     "titulo" => "The Grand Promenade",
                     "descripcion" => "The quiet, stroller-friendly walk behind Bathhouse Row."
@@ -77,15 +77,15 @@
                 </div>
 
                 <div class="spring-panels">
-                    <div class="spring-panel" style="--panel-bg: linear-gradient(155deg, rgba(215, 154, 62, 0.05), rgba(169, 106, 30, 0.06)), url('images/torre_mirador.webp');">
+                    <div class="spring-panel" style="--panel-bg: linear-gradient(155deg, rgba(215, 154, 62, 0.05), rgba(169, 106, 30, 0.06)), url('/images/torre_mirador.webp');">
                         <h3>Hot Springs Mountain Tower</h3>
                         <p>Ride the elevator up for views over the Ouachita Mountains — the whole city and the lakes from one spot, and the easiest big view in Hot Springs.</p>
                     </div>
-                    <div class="spring-panel" style="--panel-bg: linear-gradient(155deg, rgba(106, 178, 168, 0.05), rgba(31, 89, 81, 0.06)), url('images/jardin_garvan.webp');">
+                    <div class="spring-panel" style="--panel-bg: linear-gradient(155deg, rgba(106, 178, 168, 0.05), rgba(31, 89, 81, 0.06)), url('/images/jardin_garvan.webp');">
                         <h3>Garvan Woodland Gardens</h3>
                         <p>Botanical gardens on Lake Hamilton, with the Anthony Chapel — a glass-and-wood chapel standing in the woods. The gardens are a slow morning that kids actually enjoy.</p>
                     </div>
-                    <div class="spring-panel" style="--panel-bg: linear-gradient(155deg, rgba(173, 109, 101, 0.05), rgba(120, 54, 43, 0.06)), url('images/paseo_promenade.webp');">
+                    <div class="spring-panel" style="--panel-bg: linear-gradient(155deg, rgba(173, 109, 101, 0.05), rgba(120, 54, 43, 0.06)), url('/images/paseo_promenade.webp');">
                         <h3>The Grand Promenade</h3>
                         <p>A brick walkway behind Bathhouse Row — the quiet, stroller-friendly way to walk the length of the Row, above the street.</p>
                     </div>

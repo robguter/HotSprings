@@ -10,13 +10,13 @@
             // Carousel cards: real Hot Springs photos already on the site.
             $imagenes_hotsprings = [
                 [
-                    "archivo" => "images/oaklawn.webp",
+                    "archivo" => "/images/oaklawn.webp",
                     "alt" => "Derby Day at Oaklawn in Hot Springs",
                     "titulo" => "Derby Day",
                     "descripcion" => "Arkansas Derby Day at Oaklawn — the biggest race weekend in town."
                 ],
                 [
-                    "archivo" => "images/calle_central.webp",
+                    "archivo" => "/images/calle_central.webp",
                     "alt" => "Central Avenue in downtown Hot Springs",
                     "titulo" => "On Central Avenue",
                     "descripcion" => "Racetrack, casino, hotel and spa in one place on Central Avenue."
@@ -72,15 +72,15 @@
                 </div>
 
                 <div class="spring-panels">
-                    <div class="spring-panel" style="--panel-bg: linear-gradient(155deg, rgba(173, 109, 101, 0.05), rgba(120, 54, 43, 0.06)), url('images/oaklawn.webp');">
+                    <div class="spring-panel" style="--panel-bg: linear-gradient(155deg, rgba(173, 109, 101, 0.05), rgba(120, 54, 43, 0.06)), url('/images/oaklawn.webp');">
                         <h3>Holiday Season</h3>
                         <p>The season opens Friday, November 27, 2026 — the day after Thanksgiving — and the Holiday Season runs from opening day through Sunday, January 10. Then there is a short break before the Classic Season picks up.</p>
                     </div>
-                    <div class="spring-panel" style="--panel-bg: linear-gradient(155deg, rgba(215, 154, 62, 0.05), rgba(169, 106, 30, 0.06)), url('images/calle_central.webp');">
+                    <div class="spring-panel" style="--panel-bg: linear-gradient(155deg, rgba(215, 154, 62, 0.05), rgba(169, 106, 30, 0.06)), url('/images/calle_central.webp');">
                         <h3>Classic Season</h3>
                         <p>The Classic Season runs Friday, January 22 through Saturday, May 1, 2027, which is Kentucky Derby Day. Most weeks, racing happens Friday through Sunday, with some Thursdays added in the spring. There is no racing on Christmas Day or Easter Sunday.</p>
                     </div>
-                    <div class="spring-panel" style="--panel-bg: linear-gradient(155deg, rgba(106, 178, 168, 0.05), rgba(31, 89, 81, 0.06)), url('images/oaklawn.webp');">
+                    <div class="spring-panel" style="--panel-bg: linear-gradient(155deg, rgba(106, 178, 168, 0.05), rgba(31, 89, 81, 0.06)), url('/images/oaklawn.webp');">
                         <h3>Race day hours</h3>
                         <p>The gates open at 11 a.m. and the first race usually goes off at 12:45 p.m. General admission on race days is free, which makes Oaklawn one of the best-value days out in Hot Springs.</p>
                     </div>

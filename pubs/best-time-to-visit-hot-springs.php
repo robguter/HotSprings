@@ -10,19 +10,19 @@
             // Carousel cards: real Hot Springs photos already on the site.
             $imagenes_hotsprings = [
                 [
-                    "archivo" => "images/jardin_garvan.webp",
+                    "archivo" => "/images/jardin_garvan.webp",
                     "alt" => "Garvan Woodland Gardens in bloom",
                     "titulo" => "Spring in the gardens",
                     "descripcion" => "Spring brings the festivals — and the Derby."
                 ],
                 [
-                    "archivo" => "images/lago_ouachita.webp",
+                    "archivo" => "/images/lago_ouachita.webp",
                     "alt" => "Lake Ouachita, clear water and forested shore",
                     "titulo" => "Summer on the water",
                     "descripcion" => "Summer is lake season on Ouachita, Hamilton and Catherine."
                 ],
                 [
-                    "archivo" => "images/sendero_bosque.webp",
+                    "archivo" => "/images/sendero_bosque.webp",
                     "alt" => "Forest trail in the Ouachita Mountains",
                     "titulo" => "Fall on the trails",
                     "descripcion" => "Fall brings the foliage — and a run of festivals."
@@ -76,19 +76,19 @@
                 </div>
 
                 <div class="spring-panels">
-                    <div class="spring-panel" style="--panel-bg: linear-gradient(155deg, rgba(106, 178, 168, 0.05), rgba(31, 89, 81, 0.06)), url('images/jardin_garvan.webp');">
+                    <div class="spring-panel" style="--panel-bg: linear-gradient(155deg, rgba(106, 178, 168, 0.05), rgba(31, 89, 81, 0.06)), url('/images/jardin_garvan.webp');">
                         <h3>Spring: festivals and the Derby</h3>
                         <p>March and April pack the calendar: the World's Shortest St. Patrick's Day Parade on March 17, the Valley of the Vapors music festival in March, the Arkansas Derby on April 10, 2027, and the Arts &amp; the Park festival in late April.</p>
                     </div>
-                    <div class="spring-panel" style="--panel-bg: linear-gradient(155deg, rgba(215, 154, 62, 0.05), rgba(169, 106, 30, 0.06)), url('images/lago_ouachita.webp');">
+                    <div class="spring-panel" style="--panel-bg: linear-gradient(155deg, rgba(215, 154, 62, 0.05), rgba(169, 106, 30, 0.06)), url('/images/lago_ouachita.webp');">
                         <h3>Summer: lake season</h3>
                         <p>Summer is lake season on Ouachita, Hamilton and Catherine. June adds the Hot Springs Music Festival and free live music every Thursday night on Bridge Street.</p>
                     </div>
-                    <div class="spring-panel" style="--panel-bg: linear-gradient(155deg, rgba(173, 109, 101, 0.05), rgba(120, 54, 43, 0.06)), url('images/sendero_bosque.webp');">
+                    <div class="spring-panel" style="--panel-bg: linear-gradient(155deg, rgba(173, 109, 101, 0.05), rgba(120, 54, 43, 0.06)), url('/images/sendero_bosque.webp');">
                         <h3>Fall: foliage and festivals</h3>
                         <p>Fall brings the foliage on the trails and a run of festivals: Big Steam Blues in late September, the Documentary Film Festival and the Birding Festival in October, and the Arkansas Elvis Festival later in the month.</p>
                     </div>
-                    <div class="spring-panel" style="--panel-bg: linear-gradient(155deg, rgba(215, 154, 62, 0.05), rgba(169, 106, 30, 0.06)), url('images/oaklawn.webp');">
+                    <div class="spring-panel" style="--panel-bg: linear-gradient(155deg, rgba(215, 154, 62, 0.05), rgba(169, 106, 30, 0.06)), url('/images/oaklawn.webp');">
                         <h3>Winter: racing season</h3>
                         <p>The Oaklawn racing season opens Friday, November 27, 2026 — the earliest opening day in track history —
                             with the $150,000 Hot Springs Stakes for 3-year-olds at one mile. Gates open at 11 a.m.,

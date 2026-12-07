@@ -10,19 +10,19 @@
             // Carousel cards: real Hot Springs photos already on the site.
             $imagenes_hotsprings = [
                 [
-                    "archivo" => "images/piscina_termal.webp",
+                    "archivo" => "/images/piscina_termal.webp",
                     "alt" => "Outdoor thermal pool with steam rising",
                     "titulo" => "Day 1 — Bathhouse Row",
                     "descripcion" => "The thermal baths and the historic row."
                 ],
                 [
-                    "archivo" => "images/lago_ouachita.webp",
+                    "archivo" => "/images/lago_ouachita.webp",
                     "alt" => "Lake Ouachita seen from a forested overlook",
                     "titulo" => "Day 2 — Gardens & Lake",
                     "descripcion" => "Garvan Gardens, the chapel and Lake Hamilton."
                 ],
                 [
-                    "archivo" => "images/spa_relax.webp",
+                    "archivo" => "/images/spa_relax.webp",
                     "alt" => "Spa and massage session",
                     "titulo" => "Thermal Water",
                     "descripcion" => "Hot spring water, straight from the mountain."
@@ -76,15 +76,15 @@
                 </div>
 
                 <div class="spring-panels">
-                    <div class="spring-panel" style="--panel-bg: linear-gradient(155deg, rgba(173, 109, 101, 0.05), rgba(120, 54, 43, 0.06)), url('images/spa_relax.webp');">
+                    <div class="spring-panel" style="--panel-bg: linear-gradient(155deg, rgba(173, 109, 101, 0.05), rgba(120, 54, 43, 0.06)), url('/images/spa_relax.webp');">
                         <h3>Understand it first: the Fordyce</h3>
                         <p>Begin at the Fordyce Bathhouse Visitor Center and Museum (free, 369 Central Ave) to understand how the springs made this town. Then walk Bathhouse Row — eight historic bathhouses built between 1892 and 1923 — and the Grand Promenade behind it.</p>
                     </div>
-                    <div class="spring-panel" style="--panel-bg: linear-gradient(155deg, rgba(106, 178, 168, 0.05), rgba(31, 89, 81, 0.06)), url('images/piscina_termal.webp');">
+                    <div class="spring-panel" style="--panel-bg: linear-gradient(155deg, rgba(106, 178, 168, 0.05), rgba(31, 89, 81, 0.06)), url('/images/piscina_termal.webp');">
                         <h3>Then soak</h3>
                         <p>Choose your ritual: the Buckstaff, operating since 1912, for the traditional private-tub bath, or Quapaw Baths and Spa for modern thermal pools. On the way, fill a jug at one of the hot-water jug fountains — the locals do.</p>
                     </div>
-                    <div class="spring-panel" style="--panel-bg: linear-gradient(155deg, rgba(215, 154, 62, 0.05), rgba(169, 106, 30, 0.06)), url('images/calle_central.webp');">
+                    <div class="spring-panel" style="--panel-bg: linear-gradient(155deg, rgba(215, 154, 62, 0.05), rgba(169, 106, 30, 0.06)), url('/images/calle_central.webp');">
                         <h3>Dinner on Central Avenue</h3>
                         <p>Finish with dinner on Central Avenue and a drink at Superior Bathhouse Brewery — the brewery inside the national park that brews its beer with thermal water.</p>
                     </div>
@@ -108,15 +108,15 @@
                 </div>
 
                 <div class="spring-panels">
-                    <div class="spring-panel" style="--panel-bg: linear-gradient(155deg, rgba(106, 178, 168, 0.05), rgba(31, 89, 81, 0.06)), url('images/jardin_garvan.webp');">
+                    <div class="spring-panel" style="--panel-bg: linear-gradient(155deg, rgba(106, 178, 168, 0.05), rgba(31, 89, 81, 0.06)), url('/images/jardin_garvan.webp');">
                         <h3>Garvan Woodland Gardens</h3>
                         <p>Morning at Garvan Woodland Gardens (550 Arkridge Rd) — 210 acres of gardens on Lake Hamilton. Go early, and see the Anthony Chapel in the quiet light before the crowds.</p>
                     </div>
-                    <div class="spring-panel" style="--panel-bg: linear-gradient(155deg, rgba(215, 154, 62, 0.05), rgba(169, 106, 30, 0.06)), url('images/lago_ouachita.webp');">
+                    <div class="spring-panel" style="--panel-bg: linear-gradient(155deg, rgba(215, 154, 62, 0.05), rgba(169, 106, 30, 0.06)), url('/images/lago_ouachita.webp');">
                         <h3>Afternoon on Lake Hamilton</h3>
                         <p>Rent a boat, take a duck tour, or keep it simple with a long lakeside lunch. The lake is the second half of the Hot Springs trip — do not skip it for more downtown.</p>
                     </div>
-                    <div class="spring-panel" style="--panel-bg: linear-gradient(155deg, rgba(173, 109, 101, 0.05), rgba(120, 54, 43, 0.06)), url('images/torre_mirador.webp');">
+                    <div class="spring-panel" style="--panel-bg: linear-gradient(155deg, rgba(173, 109, 101, 0.05), rgba(120, 54, 43, 0.06)), url('/images/torre_mirador.webp');">
                         <h3>If energy remains</h3>
                         <p>Add one: Oaklawn racing or the casino, Magic Springs Theme and Water Park (1701 E Grand Ave) if you are traveling with kids, or Hot Springs Mountain Tower for the view before you leave.</p>
                     </div>
@@ -170,7 +170,7 @@
                 <p class="kicker">Day 1 ends in the tub. Drop a bath bomb in the hotel bathtub and let the thermal day finish the way it started.</p>
                 <div style="display:grid; grid-template-columns:repeat(auto-fit, minmax(280px, 1fr)); gap:24px; margin-top:24px;">
                     <div style="border:1px solid #e5e0d8; border-radius:12px; overflow:hidden; background:#fff;">
-                        <img src="images/spa-bombas.jpg" alt="Bath bombs gift set" style="width:100%; display:block;">
+                        <img src="/images/spa-bombas.jpg" alt="Bath bombs gift set" style="width:100%; display:block;">
                         <div style="padding:18px;">
                             <h3 style="margin:0 0 8px;">LUXDOUCE Bath Bombs Gift Set, 48 pieces</h3>
                             <p>48 bath bombs in 18 scents — color, foam and fragrance for every bath of the trip. One for tonight, the rest for the suitcase home.</p>
@@ -223,7 +223,7 @@
                 <p class="kicker">The last evening is for the tub and the suitcase: the tray that holds your book and your tea, and the gift basket for whoever stayed home.</p>
                 <div style="display:grid; grid-template-columns:repeat(auto-fit, minmax(280px, 1fr)); gap:24px; margin-top:24px;">
                     <div style="border:1px solid #e5e0d8; border-radius:12px; overflow:hidden; background:#fff;">
-                        <img src="images/spa-bandeja.jpg" alt="Bamboo bathtub caddy tray" style="width:100%; display:block;">
+                        <img src="/images/spa-bandeja.jpg" alt="Bamboo bathtub caddy tray" style="width:100%; display:block;">
                         <div style="padding:18px;">
                             <h3 style="margin:0 0 8px;">XcE Foldable Bamboo Bathtub Caddy Tray</h3>
                             <p>Bamboo that folds out to 41 inches: book, tea and phone within reach, dry. The hotel tub becomes the best seat in the room.</p>
@@ -235,7 +235,7 @@
                         </div>
                     </div>
                     <div style="border:1px solid #e5e0d8; border-radius:12px; overflow:hidden; background:#fff;">
-                        <img src="images/spa-canasta.jpg" alt="Spa gift basket" style="width:100%; display:block;">
+                        <img src="/images/spa-canasta.jpg" alt="Spa gift basket" style="width:100%; display:block;">
                         <div style="padding:18px;">
                             <h3 style="margin:0 0 8px;">Lovery Vanilla Coconut Spa Gift Basket, 9 pieces</h3>
                             <p>Shower gel, bubble bath, scrub, body oil, two large bath bombs, bath salts and a towel in a handmade basket. The Hot Springs souvenir that actually gets used at home.</p>

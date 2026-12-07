@@ -10,19 +10,19 @@
             // Carousel cards: real Hot Springs photos already on the site.
             $imagenes_hotsprings = [
                 [
-                    "archivo" => "images/sendero_bosque.webp",
+                    "archivo" => "/images/sendero_bosque.webp",
                     "alt" => "Forest trail in Hot Springs National Park",
                     "titulo" => "Forest trails",
                     "descripcion" => "26 miles of trails in the mountains right behind downtown."
                 ],
                 [
-                    "archivo" => "images/paseo_promenade.webp",
+                    "archivo" => "/images/paseo_promenade.webp",
                     "alt" => "The Grand Promenade walkway behind Bathhouse Row",
                     "titulo" => "Grand Promenade",
                     "descripcion" => "The easiest walk in the park — flat, shaded, half a mile."
                 ],
                 [
-                    "archivo" => "images/torre_mirador.webp",
+                    "archivo" => "/images/torre_mirador.webp",
                     "alt" => "View over Hot Springs from the Mountain Tower",
                     "titulo" => "From the summit",
                     "descripcion" => "Hot Springs Mountain Tower: 360-degree views above the trails."
@@ -78,15 +78,15 @@
                 </div>
 
                 <div class="spring-panels">
-                    <div class="spring-panel" style="--panel-bg: linear-gradient(155deg, rgba(106, 178, 168, 0.05), rgba(31, 89, 81, 0.06)), url('images/paseo_promenade.webp');">
+                    <div class="spring-panel" style="--panel-bg: linear-gradient(155deg, rgba(106, 178, 168, 0.05), rgba(31, 89, 81, 0.06)), url('/images/paseo_promenade.webp');">
                         <h3>Grand Promenade — 0.5 miles</h3>
                         <p>The easiest and most popular walk in the park: a paved, brick walkway along the hillside directly behind Bathhouse Row. Flat, shaded, stroller- and wheelchair-friendly, about half an hour at a stroll, with views down over the bathhouses and the city.</p>
                     </div>
-                    <div class="spring-panel" style="--panel-bg: linear-gradient(155deg, rgba(106, 178, 168, 0.05), rgba(31, 89, 81, 0.06)), url('images/sendero_bosque.webp');">
+                    <div class="spring-panel" style="--panel-bg: linear-gradient(155deg, rgba(106, 178, 168, 0.05), rgba(31, 89, 81, 0.06)), url('/images/sendero_bosque.webp');">
                         <h3>Fountain Trail — very short</h3>
                         <p>A short connector trail near the north end of the park, good for a quick stretch of the legs between other stops. More of a link than a destination, but an easy way to add a little forest to a downtown day.</p>
                     </div>
-                    <div class="spring-panel" style="--panel-bg: linear-gradient(155deg, rgba(215, 154, 62, 0.05), rgba(169, 106, 30, 0.06)), url('images/torre_mirador.webp');">
+                    <div class="spring-panel" style="--panel-bg: linear-gradient(155deg, rgba(215, 154, 62, 0.05), rgba(169, 106, 30, 0.06)), url('/images/torre_mirador.webp');">
                         <h3>Hot Springs Mountain Trail — 1.7 miles</h3>
                         <p>The park's classic loop circles the top of Hot Springs Mountain, passing scenic overlooks with views over the city and the Ouachita Mountains. Mostly gentle, shaded nearly the whole way. Allow about an hour to an hour and a half. At the summit, the Mountain Tower offers 360-degree views — a paid attraction, worth it on a clear day.</p>
                     </div>
