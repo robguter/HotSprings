@@ -1,28 +1,16 @@
 RewriteEngine On
 
-<<<<<<< HEAD
-# 1.- Si viene con www, quítalo y fuerza https (no aplica en local: localhost, sisterag, 127.0.0.1)
-=======
 # 1. Si viene con www, quítalo y fuerza https (no aplica en local: localhost, sisterag, 127.0.0.1)
->>>>>>> 0b31a57d947956cb5e5a09a7b967ef3431e676cd
 RewriteCond %{HTTP_HOST} !^(localhost|sisterag|127\.0\.0\.1) [NC]
 RewriteCond %{HTTP_HOST} ^www\.(.+)$ [NC]
 RewriteRule ^ https://%1%{REQUEST_URI} [R=301,L]
 
-<<<<<<< HEAD
-# 2.- Si viene sin www pero por http, fuerza https (no aplica en local: localhost, sisterag, 127.0.0.1)
-=======
 # 2. Si viene sin www pero por http, fuerza https (no aplica en local: localhost, sisterag, 127.0.0.1)
->>>>>>> 0b31a57d947956cb5e5a09a7b967ef3431e676cd
 RewriteCond %{HTTP_HOST} !^(localhost|sisterag|127\.0\.0\.1) [NC]
 RewriteCond %{HTTPS} off
 RewriteRule ^ https://%{HTTP_HOST}%{REQUEST_URI} [R=301,L]
 
-<<<<<<< HEAD
-# 3a.- index.php e inicio.php de la raíz van a la raíz (la portada)
-=======
 # 3a. index.php e inicio.php de la raíz van a la raíz (la portada)
->>>>>>> 0b31a57d947956cb5e5a09a7b967ef3431e676cd
 RewriteCond %{THE_REQUEST} \s/+(index|inicio)\.php[\s?] [NC]
 RewriteRule ^ / [R=301,L]
 
