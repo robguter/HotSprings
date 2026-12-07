@@ -10,19 +10,19 @@
             // Carousel cards: real Hot Springs photos already on the site.
             $imagenes_hotsprings = [
                 [
-                    "archivo" => "/images/paseo_promenade.webp",
+                    "archivo" => "images/paseo_promenade.webp",
                     "alt" => "The Grand Promenade walkway behind Bathhouse Row",
                     "titulo" => "The Grand Promenade",
                     "descripcion" => "Free, shaded and beautiful — the half-mile brick walkway behind Bathhouse Row."
                 ],
                 [
-                    "archivo" => "/images/calle_central.webp",
+                    "archivo" => "images/calle_central.webp",
                     "alt" => "Central Avenue in downtown Hot Springs",
                     "titulo" => "Downtown, free",
                     "descripcion" => "Bathhouse Row and Central Avenue cost nothing to walk."
                 ],
                 [
-                    "archivo" => "/images/torre_mirador.webp",
+                    "archivo" => "images/torre_mirador.webp",
                     "alt" => "View over Hot Springs from the Mountain Tower",
                     "titulo" => "Worth paying for",
                     "descripcion" => "The Mountain Tower view — the one paid panorama worth it on a clear day."
@@ -77,15 +77,15 @@
                 </div>
 
                 <div class="spring-panels">
-                    <div class="spring-panel" style="--panel-bg: linear-gradient(155deg, rgba(106, 178, 168, 0.05), rgba(31, 89, 81, 0.06)), url('/images/paseo_promenade.webp');">
+                    <div class="spring-panel" style="--panel-bg: linear-gradient(155deg, rgba(106, 178, 168, 0.05), rgba(31, 89, 81, 0.06)), url('images/paseo_promenade.webp');">
                         <h3>Trails and the Promenade</h3>
                         <p>All 26 miles of hiking trails are free — walk the Grand Promenade behind Bathhouse Row, climb to Goat Rock for the view, or spend a whole day on the Sunset Trail. None of it costs a cent.</p>
                     </div>
-                    <div class="spring-panel" style="--panel-bg: linear-gradient(155deg, rgba(173, 109, 101, 0.05), rgba(120, 54, 43, 0.06)), url('/images/calle_central.webp');">
+                    <div class="spring-panel" style="--panel-bg: linear-gradient(155deg, rgba(173, 109, 101, 0.05), rgba(120, 54, 43, 0.06)), url('images/calle_central.webp');">
                         <h3>The Fordyce Museum</h3>
                         <p>The grandest building on Bathhouse Row is now the park's visitor center and a free museum, open daily from 9 a.m. to 5 p.m. (closed Thanksgiving, Christmas, and New Year's Day). Three floors of restored bath halls, a gymnasium, and a music room — one of the best free museums in Arkansas.</p>
                     </div>
-                    <div class="spring-panel" style="--panel-bg: linear-gradient(155deg, rgba(215, 154, 62, 0.05), rgba(169, 106, 30, 0.06)), url('/images/torre_mirador.webp');">
+                    <div class="spring-panel" style="--panel-bg: linear-gradient(155deg, rgba(215, 154, 62, 0.05), rgba(169, 106, 30, 0.06)), url('images/torre_mirador.webp');">
                         <h3>The view worth paying for</h3>
                         <p>The Hot Springs Mountain Tower is a paid observation tower with 360-degree views — the best panorama in town, and worth it once, on a clear day. Everything else in this guide is free.</p>
                     </div>

@@ -10,13 +10,13 @@
             // Carousel cards: real Hot Springs photos already on the site.
             $imagenes_hotsprings = [
                 [
-                    "archivo" => "/images/lago_ouachita.webp",
+                    "archivo" => "images/lago_ouachita.webp",
                     "alt" => "Clear lake water in the Ouachita Mountains",
                     "titulo" => "The lakes",
                     "descripcion" => "Eleven lakes inside the gates — fishing, boating, swimming and beaches."
                 ],
                 [
-                    "archivo" => "/images/sendero_bosque.webp",
+                    "archivo" => "images/sendero_bosque.webp",
                     "alt" => "Forest trail in the Ouachita Mountains",
                     "titulo" => "Trails",
                     "descripcion" => "30 miles of hiking and biking trails through the pines."
@@ -73,15 +73,15 @@
                 </div>
 
                 <div class="spring-panels">
-                    <div class="spring-panel" style="--panel-bg: linear-gradient(155deg, rgba(106, 178, 168, 0.05), rgba(31, 89, 81, 0.06)), url('/images/sendero_bosque.webp');">
+                    <div class="spring-panel" style="--panel-bg: linear-gradient(155deg, rgba(106, 178, 168, 0.05), rgba(31, 89, 81, 0.06)), url('images/sendero_bosque.webp');">
                         <h3>The village itself</h3>
                         <p>Inside the gates are 11 lakes, two full-service marinas, two swimming beaches, 30 miles of hiking and biking trails, a 13-court tennis center, a 14-court pickleball facility, a fitness center with an indoor pool, and more than 200 clubs and organizations. The streets are named after Spanish explorers, and the whole place moves at a slower pace than the city down the road.</p>
                     </div>
-                    <div class="spring-panel" style="--panel-bg: linear-gradient(155deg, rgba(106, 178, 168, 0.05), rgba(31, 89, 81, 0.06)), url('/images/lago_ouachita.webp');">
+                    <div class="spring-panel" style="--panel-bg: linear-gradient(155deg, rgba(106, 178, 168, 0.05), rgba(31, 89, 81, 0.06)), url('images/lago_ouachita.webp');">
                         <h3>The lakes</h3>
                         <p>Golf gets the attention, but the lakes are the Village's other great asset. Lake Balboa is the largest, with a marina, a boat ramp, and a beach. Lake Coronado, Lake Cortez, and Lake DeSoto are the other big names — all of them offer fishing, boating, swimming, and water sports, and the lakes are stocked with bass and crappie.</p>
                     </div>
-                    <div class="spring-panel" style="--panel-bg: linear-gradient(155deg, rgba(215, 154, 62, 0.05), rgba(169, 106, 30, 0.06)), url('/images/sendero_bosque.webp');">
+                    <div class="spring-panel" style="--panel-bg: linear-gradient(155deg, rgba(215, 154, 62, 0.05), rgba(169, 106, 30, 0.06)), url('images/sendero_bosque.webp');">
                         <h3>Trails and quiet</h3>
                         <p>Thirty miles of hiking and biking trails wind through the pines. There is no nightlife scene inside the Village — evenings are for the porch, the grill, and the lake. If you want restaurants and bars, downtown Hot Springs is a 20-minute drive.</p>
                     </div>

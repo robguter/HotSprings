@@ -10,19 +10,19 @@
             // Carousel cards: real Hot Springs photos already on the site.
             $imagenes_hotsprings = [
                 [
-                    "archivo" => "/images/calle_central.webp",
+                    "archivo" => "images/calle_central.webp",
                     "alt" => "Central Avenue in downtown Hot Springs",
                     "titulo" => "Central Avenue",
                     "descripcion" => "Downtown Hot Springs, where most of the restaurants are."
                 ],
                 [
-                    "archivo" => "/images/paseo_promenade.webp",
+                    "archivo" => "images/paseo_promenade.webp",
                     "alt" => "The Grand Promenade walkway behind Bathhouse Row",
                     "titulo" => "Bathhouse Row",
                     "descripcion" => "Dinner on the Row, steps from the thermal water."
                 ],
                 [
-                    "archivo" => "/images/torre_mirador.webp",
+                    "archivo" => "images/torre_mirador.webp",
                     "alt" => "View over Hot Springs from the Mountain Tower",
                     "titulo" => "Dinner with a view",
                     "descripcion" => "The city from above — the Arlington looks out over the Row."
@@ -77,15 +77,15 @@
                 </div>
 
                 <div class="spring-panels">
-                    <div class="spring-panel" style="--panel-bg: linear-gradient(155deg, rgba(173, 109, 101, 0.05), rgba(120, 54, 43, 0.06)), url('/images/calle_central.webp');">
+                    <div class="spring-panel" style="--panel-bg: linear-gradient(155deg, rgba(173, 109, 101, 0.05), rgba(120, 54, 43, 0.06)), url('images/calle_central.webp');">
                         <h3>Central Avenue</h3>
                         <p>The Ohio Club has poured drinks at 336 Central Avenue since 1905 — the oldest bar in Arkansas. Order the Reuben, stay for the live music, and look for the Al Capone-era history. Down the same street, Rolando's, The Vault and DeLuca's Pizzeria are the names first-time visitors hear most.</p>
                     </div>
-                    <div class="spring-panel" style="--panel-bg: linear-gradient(155deg, rgba(106, 178, 168, 0.05), rgba(31, 89, 81, 0.06)), url('/images/paseo_promenade.webp');">
+                    <div class="spring-panel" style="--panel-bg: linear-gradient(155deg, rgba(106, 178, 168, 0.05), rgba(31, 89, 81, 0.06)), url('images/paseo_promenade.webp');">
                         <h3>Bathhouse Row</h3>
                         <p>Superior Bathhouse Brewery sits right on Bathhouse Row — the only brewery inside a U.S. national park — and brews its beer with thermal spring water. On weekends from April through October, book ahead.</p>
                     </div>
-                    <div class="spring-panel" style="--panel-bg: linear-gradient(155deg, rgba(215, 154, 62, 0.05), rgba(169, 106, 30, 0.06)), url('/images/torre_mirador.webp');">
+                    <div class="spring-panel" style="--panel-bg: linear-gradient(155deg, rgba(215, 154, 62, 0.05), rgba(169, 106, 30, 0.06)), url('images/torre_mirador.webp');">
                         <h3>Dinner with a view</h3>
                         <p>The Arlington Hotel restaurant overlooks Bathhouse Row from the hotel on Central Avenue. Like Superior, it books out on weekends from April through October, so reserve ahead.</p>
                     </div>

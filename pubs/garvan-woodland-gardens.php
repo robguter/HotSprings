@@ -10,13 +10,13 @@
             // Carousel cards: real Hot Springs photos already on the site.
             $imagenes_hotsprings = [
                 [
-                    "archivo" => "/images/jardin_garvan.webp",
+                    "archivo" => "images/jardin_garvan.webp",
                     "alt" => "Garvan Woodland Gardens in Hot Springs",
                     "titulo" => "The gardens",
                     "descripcion" => "210 acres of botanical garden on a wooded peninsula on Lake Hamilton."
                 ],
                 [
-                    "archivo" => "/images/sendero_bosque.webp",
+                    "archivo" => "images/sendero_bosque.webp",
                     "alt" => "Shaded woodland path in Hot Springs",
                     "titulo" => "Shaded paths",
                     "descripcion" => "Wooded paths, still ponds and lake views around every bend."
@@ -73,15 +73,15 @@
                 </div>
 
                 <div class="spring-panels">
-                    <div class="spring-panel" style="--panel-bg: linear-gradient(155deg, rgba(106, 178, 168, 0.05), rgba(31, 89, 81, 0.06)), url('/images/jardin_garvan.webp');">
+                    <div class="spring-panel" style="--panel-bg: linear-gradient(155deg, rgba(106, 178, 168, 0.05), rgba(31, 89, 81, 0.06)), url('images/jardin_garvan.webp');">
                         <h3>The Garden of the Pine Wind</h3>
                         <p>One of the garden's highlights is the Garden of the Pine Wind, a four-acre Japanese garden with koi ponds, waterfalls, stone bridges, and carefully placed pines. Walk slowly here, watch the koi glide under the bridges, and listen to the water. In spring it fills with color; in fall, the maples turn red and gold.</p>
                     </div>
-                    <div class="spring-panel" style="--panel-bg: linear-gradient(155deg, rgba(106, 178, 168, 0.05), rgba(31, 89, 81, 0.06)), url('/images/sendero_bosque.webp');">
+                    <div class="spring-panel" style="--panel-bg: linear-gradient(155deg, rgba(106, 178, 168, 0.05), rgba(31, 89, 81, 0.06)), url('images/sendero_bosque.webp');">
                         <h3>The Children's Garden &amp; Tree House</h3>
                         <p>If you are traveling with kids, head for the Children's Garden and its famous tree house — the Bob and Sunny Evans Tree House. A four-story adventure structure built among the trees, with bridges, tunnels, and lookouts, just as much fun for adults as for children.</p>
                     </div>
-                    <div class="spring-panel" style="--panel-bg: linear-gradient(155deg, rgba(215, 154, 62, 0.05), rgba(169, 106, 30, 0.06)), url('/images/jardin_garvan.webp');">
+                    <div class="spring-panel" style="--panel-bg: linear-gradient(155deg, rgba(215, 154, 62, 0.05), rgba(169, 106, 30, 0.06)), url('images/jardin_garvan.webp');">
                         <h3>What else to see</h3>
                         <p>Beyond those highlights, the gardens reward wandering: a bonsai garden with small, patiently shaped trees; the Perry Wildflower Overlook, with views out over the lake; and sculptures placed along the paths that turn a walk into a kind of treasure hunt. There is also a golf cart tour — ask at the entrance, since cart tickets are sold on site, not online.</p>
                     </div>

@@ -98,17 +98,17 @@
         <meta property="og:description" content="<?php echo htmlspecialchars($desc_pagina); ?>">
         <meta property="og:url" content="<?php echo $url_canonica; ?>">
         <meta property="og:locale" content="<?php echo $og_locale; ?>">
-        <meta property="og:image" content="https://tiendahotspringsllc.com/images/og-hot-springs.jpg">
+        <meta property="og:image" content="images/og-hot-springs.jpg">
         <meta property="og:image:width" content="1200">
         <meta property="og:image:height" content="630">
         <meta name="twitter:card" content="summary_large_image">
         <meta name="twitter:title" content="<?php echo htmlspecialchars($titulo_pagina); ?>">
         <meta name="twitter:description" content="<?php echo htmlspecialchars($desc_pagina); ?>">
-        <meta name="twitter:image" content="https://tiendahotspringsllc.com/images/og-hot-springs.jpg">
+        <meta name="twitter:image" content="images/og-hot-springs.jpg">
 
-        <link rel="icon" type="image/x-icon" href="/images/favicon.ico">
+        <link rel="icon" type="image/x-icon" href="images/favicon.ico">
         <link rel="preconnect" href="https://fonts.googleapis.com">
-        <link rel="stylesheet" href="/css/style.css?v=3">
+        <link rel="stylesheet" href="css/style.css?v=3">
         <style>
             .lang-switcher{display:inline-flex;align-items:center;gap:.4rem;font-size:.85rem;font-weight:600;white-space:nowrap}
             .lang-switcher a{text-decoration:none;opacity:.55}
@@ -141,7 +141,7 @@
                     '@id' => 'https://tiendahotspringsllc.com/#organization',
                     'name' => 'Hot Springs LLC',
                     'url' => 'https://tiendahotspringsllc.com/',
-                    'logo' => 'https://tiendahotspringsllc.com/images/hsllc.png',
+                    'logo' => 'images/hsllc.png',
                     'email' => 'admin@tiendahotspringsllc.com',
                 ],
                 [
@@ -156,7 +156,7 @@
                     'name' => 'Hot Springs, Arkansas',
                     'description' => $schema_dest_desc,
                     'url' => 'https://tiendahotspringsllc.com/',
-                    'image' => 'https://tiendahotspringsllc.com/images/og-hot-springs.jpg',
+                    'image' => 'images/og-hot-springs.jpg',
                     'geo' => [
                         '@type' => 'GeoCoordinates',
                         'latitude' => 34.5037,
@@ -195,7 +195,7 @@
         <header class="site-header">
             <div class="wrap">
                 <a href="<?php echo $home_url; ?>" class="logo" aria-label="<?php echo $aria_logo; ?>">
-                    <img src="/images/hsllc.png" alt="Hot Springs LLC, logo" width="40" height="40">
+                    <img src="images/hsllc.png" alt="Hot Springs LLC, logo" width="40" height="40">
                     <span class="logo-text">
                         <strong>Hot Springs</strong>
                         <span><?php echo $logo_sub; ?></span>

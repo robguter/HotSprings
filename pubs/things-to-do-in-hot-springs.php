@@ -10,19 +10,19 @@
             // Carousel cards: real Hot Springs photos already on the site.
             $imagenes_hotsprings = [
                 [
-                    "archivo" => "/images/entorno_natural.webp",
+                    "archivo" => "images/entorno_natural.webp",
                     "alt" => "Natural landscape around Hot Springs",
                     "titulo" => "Park, Trails & Lakes",
                     "descripcion" => "Mountains, trails and clear-water lakes all around."
                 ],
                 [
-                    "archivo" => "/images/piscina_termal.webp",
+                    "archivo" => "images/piscina_termal.webp",
                     "alt" => "Outdoor thermal pool with steam rising",
                     "titulo" => "Thermal Water",
                     "descripcion" => "Hot spring water, straight from the mountain."
                 ],
                 [
-                    "archivo" => "/images/spa_relax.webp",
+                    "archivo" => "images/spa_relax.webp",
                     "alt" => "Spa and massage session",
                     "titulo" => "Bathhouse Row",
                     "descripcion" => "Eight historic bathhouses on Central Avenue."
@@ -73,7 +73,7 @@
                 <h2>Horse racing and the casino</h2>
                 <p class="kicker">Thoroughbreds have run at Oaklawn since 1904. Today the track sits inside Arkansas's only racing casino resort, a short drive down Central Avenue from Bathhouse Row — and every spring it hosts one of the biggest horse races in the United States.</p>
                 <div class="spring-panels" style="grid-template-columns: 1fr;">
-                    <div class="spring-panel spring-panel--alta" style="--panel-bg: linear-gradient(155deg, rgba(215, 154, 62, 0.05), rgba(169, 106, 30, 0.06)), url('/images/oaklawn.webp');">
+                    <div class="spring-panel spring-panel--alta" style="--panel-bg: linear-gradient(155deg, rgba(215, 154, 62, 0.05), rgba(169, 106, 30, 0.06)), url('images/oaklawn.webp');">
                         <h3>Oaklawn Racing Casino Resort</h3>
                         <p>Derby Day at Oaklawn Park: the starting gate, the crowd and the dirt track.</p>
                     </div>
@@ -89,15 +89,15 @@
                 </div>
 
                 <div class="spring-panels">
-                    <div class="spring-panel" style="--panel-bg: linear-gradient(155deg, rgba(173, 109, 101, 0.05), rgba(120, 54, 43, 0.06)), url('/images/spa_relax.webp');">
+                    <div class="spring-panel" style="--panel-bg: linear-gradient(155deg, rgba(173, 109, 101, 0.05), rgba(120, 54, 43, 0.06)), url('images/spa_relax.webp');">
                         <h3>Bathhouse Row &amp; the Fordyce</h3>
                         <p>Walk the row of eight historic bathhouses on Central Avenue. The Fordyce Bathhouse is now the park visitor center and museum — free to enter, and the best first stop to understand the place.</p>
                     </div>
-                    <div class="spring-panel" style="--panel-bg: linear-gradient(155deg, rgba(106, 178, 168, 0.05), rgba(31, 89, 81, 0.06)), url('/images/piscina_termal.webp');">
+                    <div class="spring-panel" style="--panel-bg: linear-gradient(155deg, rgba(106, 178, 168, 0.05), rgba(31, 89, 81, 0.06)), url('images/piscina_termal.webp');">
                         <h3>Where You Can Still Soak</h3>
                         <p>Of the eight bathhouses, the Buckstaff and the Quapaw are the two where visitors can still soak in the thermal water today.</p>
                     </div>
-                    <div class="spring-panel" style="--panel-bg: linear-gradient(155deg, rgba(215, 154, 62, 0.05), rgba(169, 106, 30, 0.06)), url('/images/entorno_natural.webp');">
+                    <div class="spring-panel" style="--panel-bg: linear-gradient(155deg, rgba(215, 154, 62, 0.05), rgba(169, 106, 30, 0.06)), url('images/entorno_natural.webp');">
                         <h3>The Water Itself</h3>
                         <p>The water emerges at 143°F from 47 hot springs. There are no outdoor soaking pools in the park — soaking happens inside bathhouses and spas. In town, public filling stations let anyone fill jugs with the hot spring water for free.</p>
                     </div>
@@ -111,7 +111,7 @@
                 <p class="kicker">The bathhouses sell the ritual. These are the pieces that let you keep it at home — the same soak, in your own tub — and the gift basket to take back as a souvenir.</p>
                 <div style="display:grid; grid-template-columns:repeat(auto-fit, minmax(280px, 1fr)); gap:24px; margin-top:24px;">
                     <div style="border:1px solid #e5e0d8; border-radius:12px; overflow:hidden; background:#fff;">
-                        <img src="/images/spa-epsom.jpg" alt="Bag of Epsom bath salts" style="width:100%; display:block;">
+                        <img src="images/spa-epsom.jpg" alt="Bag of Epsom bath salts" style="width:100%; display:block;">
                         <div style="padding:18px;">
                             <h3 style="margin:0 0 8px;">Epsoak Epsom Salt, 19 lb</h3>
                             <p>Pure magnesium sulfate, unscented, made in the USA. A big bag of bath salts turns an ordinary tub into the Hot Springs soak, without the drive.</p>
@@ -123,7 +123,7 @@
                         </div>
                     </div>
                     <div style="border:1px solid #e5e0d8; border-radius:12px; overflow:hidden; background:#fff;">
-                        <img src="/images/spa-canasta.jpg" alt="Spa gift basket" style="width:100%; display:block;">
+                        <img src="images/spa-canasta.jpg" alt="Spa gift basket" style="width:100%; display:block;">
                         <div style="padding:18px;">
                             <h3 style="margin:0 0 8px;">Lovery Vanilla Coconut Spa Gift Basket, 9 pieces</h3>
                             <p>Shower gel, bubble bath, scrub, body oil, two large bath bombs, bath salts and a towel in a handmade basket. The Hot Springs souvenir that actually gets used at home.</p>
@@ -146,15 +146,15 @@
                 </div>
 
                 <div class="spring-panels">
-                    <div class="spring-panel" style="--panel-bg: linear-gradient(155deg, rgba(215, 154, 62, 0.05), rgba(169, 106, 30, 0.06)), url('/images/paseo_promenade.webp');">
+                    <div class="spring-panel" style="--panel-bg: linear-gradient(155deg, rgba(215, 154, 62, 0.05), rgba(169, 106, 30, 0.06)), url('images/paseo_promenade.webp');">
                         <h3>The Grand Promenade</h3>
                         <p>A brick walkway running behind Bathhouse Row — the quiet way to walk the length of the row, above the street.</p>
                     </div>
-                    <div class="spring-panel" style="--panel-bg: linear-gradient(155deg, rgba(106, 178, 168, 0.05), rgba(31, 89, 81, 0.06)), url('/images/torre_mirador.webp');">
+                    <div class="spring-panel" style="--panel-bg: linear-gradient(155deg, rgba(106, 178, 168, 0.05), rgba(31, 89, 81, 0.06)), url('images/torre_mirador.webp');">
                         <h3>Hot Springs Mountain Tower</h3>
                         <p>An observation tower above the city: ride the elevator up for views over the Ouachita Mountains.</p>
                     </div>
-                    <div class="spring-panel" style="--panel-bg: linear-gradient(155deg, rgba(173, 109, 101, 0.05), rgba(120, 54, 43, 0.06)), url('/images/sendero_bosque.webp');">
+                    <div class="spring-panel" style="--panel-bg: linear-gradient(155deg, rgba(173, 109, 101, 0.05), rgba(120, 54, 43, 0.06)), url('images/sendero_bosque.webp');">
                         <h3>26 Miles of Trails</h3>
                         <p>The park's hiking trails include the Goat Rock viewpoint and the long Sunset Trail. Dogs on a leash are welcome on the trails.</p>
                     </div>

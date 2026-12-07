@@ -10,13 +10,13 @@
             // Carousel cards: real Hot Springs photos already on the site.
             $imagenes_hotsprings = [
                 [
-                    "archivo" => "/images/lago_ouachita.webp",
+                    "archivo" => "images/lago_ouachita.webp",
                     "alt" => "Lake Ouachita in the Ouachita National Forest",
                     "titulo" => "The lake",
                     "descripcion" => "More than 40,000 acres of clear water in the Ouachita National Forest."
                 ],
                 [
-                    "archivo" => "/images/sendero_bosque.webp",
+                    "archivo" => "images/sendero_bosque.webp",
                     "alt" => "Forest trail with lake views at Lake Ouachita",
                     "titulo" => "Lake Ouachita Vista Trail",
                     "descripcion" => "Long views over the water from the southern shore."
@@ -73,15 +73,15 @@
                 </div>
 
                 <div class="spring-panels">
-                    <div class="spring-panel" style="--panel-bg: linear-gradient(155deg, rgba(106, 178, 168, 0.05), rgba(31, 89, 81, 0.06)), url('/images/lago_ouachita.webp');">
+                    <div class="spring-panel" style="--panel-bg: linear-gradient(155deg, rgba(106, 178, 168, 0.05), rgba(31, 89, 81, 0.06)), url('images/lago_ouachita.webp');">
                         <h3>Boating</h3>
                         <p>A pontoon is the easiest choice for families: stable, roomy, and simple to drive. Cruise the open water, then tuck into a quiet cove to swim. The lake has 600 to 900 miles of shoreline depending on the water level, so it never feels crowded once you leave the marina behind.</p>
                     </div>
-                    <div class="spring-panel" style="--panel-bg: linear-gradient(155deg, rgba(106, 178, 168, 0.05), rgba(31, 89, 81, 0.06)), url('/images/sendero_bosque.webp');">
+                    <div class="spring-panel" style="--panel-bg: linear-gradient(155deg, rgba(106, 178, 168, 0.05), rgba(31, 89, 81, 0.06)), url('images/sendero_bosque.webp');">
                         <h3>The Vista Trail</h3>
                         <p>The Lake Ouachita Vista Trail runs along the southern shore of the lake and offers long views over the water. It is a good way to see the lake from above without getting in a boat — and a dry-land break if you are not boating.</p>
                     </div>
-                    <div class="spring-panel" style="--panel-bg: linear-gradient(155deg, rgba(215, 154, 62, 0.05), rgba(169, 106, 30, 0.06)), url('/images/lago_ouachita.webp');">
+                    <div class="spring-panel" style="--panel-bg: linear-gradient(155deg, rgba(215, 154, 62, 0.05), rgba(169, 106, 30, 0.06)), url('images/lago_ouachita.webp');">
                         <h3>Fishing</h3>
                         <p>The lake is known for largemouth bass, striped bass, crappie, and catfish. Early morning and late afternoon are the best times. You will need an Arkansas fishing license, which you can buy online before your trip.</p>
                     </div>

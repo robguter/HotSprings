@@ -10,19 +10,19 @@
             // Carousel cards: real Hot Springs photos already on the site.
             $imagenes_hotsprings = [
                 [
-                    "archivo" => "/images/lago_ouachita.webp",
+                    "archivo" => "images/lago_ouachita.webp",
                     "alt" => "Lake Ouachita, clear water and forested shore",
                     "titulo" => "Lake Ouachita",
                     "descripcion" => "The largest lake entirely in Arkansas — and the clearest."
                 ],
                 [
-                    "archivo" => "/images/jardin_garvan.webp",
+                    "archivo" => "images/jardin_garvan.webp",
                     "alt" => "Garvan Woodland Gardens on the shore of Lake Hamilton",
                     "titulo" => "Garvan Woodland Gardens",
                     "descripcion" => "Botanical gardens on the shore of Lake Hamilton."
                 ],
                 [
-                    "archivo" => "/images/sendero_bosque.webp",
+                    "archivo" => "images/sendero_bosque.webp",
                     "alt" => "Forest trail in the Ouachita National Forest",
                     "titulo" => "Trails in the forest",
                     "descripcion" => "The lakes sit inside the Ouachita National Forest."
@@ -77,15 +77,15 @@
                 </div>
 
                 <div class="spring-panels">
-                    <div class="spring-panel" style="--panel-bg: linear-gradient(155deg, rgba(106, 178, 168, 0.05), rgba(31, 89, 81, 0.06)), url('/images/lago_ouachita.webp');">
+                    <div class="spring-panel" style="--panel-bg: linear-gradient(155deg, rgba(106, 178, 168, 0.05), rgba(31, 89, 81, 0.06)), url('images/lago_ouachita.webp');">
                         <h3>Lake Ouachita</h3>
                         <p>40,100 acres — the largest lake entirely in Arkansas — about 15 miles northwest of downtown, surrounded by Ouachita National Forest. The pick for clear water, kayaking and swimming.</p>
                     </div>
-                    <div class="spring-panel" style="--panel-bg: linear-gradient(155deg, rgba(215, 154, 62, 0.05), rgba(169, 106, 30, 0.06)), url('/images/jardin_garvan.webp');">
+                    <div class="spring-panel" style="--panel-bg: linear-gradient(155deg, rgba(215, 154, 62, 0.05), rgba(169, 106, 30, 0.06)), url('images/jardin_garvan.webp');">
                         <h3>Lake Hamilton &amp; Garvan Woodland Gardens</h3>
                         <p>About 7,200 acres and 18.5 miles long, ten minutes from downtown. Houses, restaurants and docks line the shore, and Garvan Woodland Gardens sits on its shore.</p>
                     </div>
-                    <div class="spring-panel" style="--panel-bg: linear-gradient(155deg, rgba(173, 109, 101, 0.05), rgba(120, 54, 43, 0.06)), url('/images/sendero_bosque.webp');">
+                    <div class="spring-panel" style="--panel-bg: linear-gradient(155deg, rgba(173, 109, 101, 0.05), rgba(120, 54, 43, 0.06)), url('images/sendero_bosque.webp');">
                         <h3>Lake Catherine State Park</h3>
                         <p>The smallest of the three lakes — 1,940 acres, 11 miles long — with Lake Catherine State Park on its shore: a swim beach, boat rentals and fishing in the woods.</p>
                     </div>
