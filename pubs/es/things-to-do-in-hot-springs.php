@@ -116,7 +116,7 @@
                         <div style="padding:18px;">
                             <h3 style="margin:0 0 8px;">Sales de Baño Epsom Epsoak, 19 lb</h3>
                             <p>Sulfato de magnesio puro, sin aroma, hecho en EE. UU. Una bolsa grande de sales de baño convierte una tina común en el baño de Hot Springs, sin manejar.</p>
-                            <p><strong>$33.99</strong> <span style="font-size:12px; color:#777;">*Precio en Amazon; puede variar.</span></p>
+                            <p><strong>$34.95</strong> <span style="font-size:12px; color:#777;">*Precio en Amazon; puede variar.</span></p>
                             <div class="bloque-botones">
                                 <a href="https://www.amazon.com/dp/B004N7DQHA?tag=hotspringsllc-20" class="btn btn-primario" target="_blank" rel="noopener sponsored">Verlo en Amazon</a>
                             </div>

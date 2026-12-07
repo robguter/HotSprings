@@ -78,17 +78,17 @@
 
                 <div class="spring-panels">
                     <div class="spring-panel" style="--panel-bg: linear-gradient(155deg, rgba(173, 109, 101, 0.05), rgba(120, 54, 43, 0.06)), url('/images/hotel_habitacion.webp');">
-                        <h3>1. Centro y Bathhouse Row</h3>
-                        <p>Alójate cerca de los históricos baños termales junto al Fordyce Visitor Center (369 Central Ave) y el Grand Promenade. Los más populares son el histórico Arlington Resort Hotel and Spa (239 Central Ave), The Waters Hotel en Bathhouse Row (340 Central Ave) y el Hotel Hale (341 Central Ave). El estacionamiento es limitado sin embargo no necesitarás un automóvil durante el fin de semana.</p>
+                        <h3>1. Centro y Bathhouse Row: mejor para quienes visitan por primera vez</h3>
+                        <p>Despierta a unos pasos de las históricas casas de baños, el Fordyce Visitor Center (369 Central Ave) y el Grand Promenade. Entre los hoteles que los viajeros reservan aquí están el histórico Arlington Resort Hotel and Spa (239 Central Ave), The Waters Hotel en Bathhouse Row (340 Central Ave) y el pequeño Hotel Hale (341 Central Ave), una antigua casa de baños con tinas de inmersión en las suites. Pagarás más y el estacionamiento es más limitado, pero quizá no necesites el auto durante todo el fin de semana.</p>
                     </div>
                     <!-- BOOKING LINK: Downtown hotels — insert after approval -->
                     <div class="spring-panel" style="--panel-bg: linear-gradient(155deg, rgba(106, 178, 168, 0.05), rgba(31, 89, 81, 0.06)), url('/images/lago_ouachita.webp');">
-                        <h3>2. Lake Hamilton</h3>
+                        <h3>2. Lake Hamilton: mejor para días de lago y grupos</h3>
                         <p>Casas vacacionales, condominios y alojamientos junto al lago, a unos 15 o 20 minutos del centro. Es la opción adecuada si vas a alquilar un bote, viajas en grupo o te quedas tres noches o más y quieres una cocina y un muelle al atardecer. Planea ir en auto al centro para los baños: el lago es la base, no la casa de baños.</p>
                     </div>
                     <!-- BOOKING LINK: Lake Hamilton stays — insert after approval -->
                     <div class="spring-panel" style="--panel-bg: linear-gradient(155deg, rgba(215, 154, 62, 0.05), rgba(169, 106, 30, 0.06)), url('/images/piscina_termal.webp');">
-                        <h3>3. Central Avenue y Oaklawn</h3>
+                        <h3>3. Central Avenue y Oaklawn: mejor para familias y buena relación calidad-precio</h3>
                         <p>Hoteles de cadena y suites cerca de Oaklawn Racing Casino Resort (2705 Central Ave), Magic Springs y el centro de convenciones; por ejemplo, Embassy Suites junto al centro de convenciones (400 Convention Blvd). Estacionamiento más fácil, desayuno incluido en muchas propiedades y un trayecto corto en auto hasta Bathhouse Row. Para la mayoría de las familias, es la mejor relación calidad-precio por noche en la ciudad.</p>
                     </div>
                     <!-- BOOKING LINK: Central Ave / family hotels — insert after approval -->
@@ -133,11 +133,11 @@
                     <div style="border:1px solid #e5e0d8; border-radius:12px; overflow:hidden; background:#fff;">
                         <img src="/images/spa-almohada.jpg" alt="Almohada de baño con ventosas" style="width:100%; display:block;">
                         <div style="padding:18px;">
-                            <h3 style="margin:0 0 8px;">Almohada de Bañera SZXYX</h3>
-                            <p>Una almohada de baño con 6 ventosas que no se sueltan: cabeza, cuello y hombros apoyados, para que un baño largo en el hotel no termine con dolor de cuello.</p>
-                            <p><strong>$15.99</strong> <span style="font-size:12px; color:#777;">*Precio en Amazon; puede variar.</span></p>
+                            <h3 style="margin:0 0 8px;">Almohada de Bañera SetSail</h3>
+                            <p>Una almohada de baño con 6 ventosas que no se sueltan: malla 4D suave, cabeza, cuello y espalda apoyados, para que un baño largo en el hotel no termine con dolor de cuello.</p>
+                            <p><strong>$19.99</strong> <span style="font-size:12px; color:#777;">*Precio en Amazon; puede variar.</span></p>
                             <div class="bloque-botones">
-                                <a href="https://www.amazon.com/dp/B0F3XDCKJZ?tag=hotspringsllc-20" class="btn btn-primario" target="_blank" rel="noopener sponsored">Verlo en Amazon</a>
+                                <a href="https://www.amazon.com/dp/B0BX2R95RV?tag=hotspringsllc-20" class="btn btn-primario" target="_blank" rel="noopener sponsored">Verlo en Amazon</a>
                             </div>
                             <p style="font-size:12px; color:#777; margin:12px 0 0;">Foto ilustrativa.</p>
                         </div>

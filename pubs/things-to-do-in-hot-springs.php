@@ -115,7 +115,7 @@
                         <div style="padding:18px;">
                             <h3 style="margin:0 0 8px;">Epsoak Epsom Salt, 19 lb</h3>
                             <p>Pure magnesium sulfate, unscented, made in the USA. A big bag of bath salts turns an ordinary tub into the Hot Springs soak, without the drive.</p>
-                            <p><strong>$33.99</strong> <span style="font-size:12px; color:#777;">*Price on Amazon; may vary.</span></p>
+                            <p><strong>$34.95</strong> <span style="font-size:12px; color:#777;">*Price on Amazon; may vary.</span></p>
                             <div class="bloque-botones">
                                 <a href="https://www.amazon.com/dp/B004N7DQHA?tag=hotspringsllc-20" class="btn btn-primario" target="_blank" rel="noopener sponsored">See it on Amazon</a>
                             </div>
