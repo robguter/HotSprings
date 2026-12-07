@@ -17,10 +17,15 @@
   $is_spanish = false;
   $url_param = $_GET['url'] ?? 'index';
 
+  // Base del sitio: '' en vivo (raíz del dominio), '/hotspringsllc/pubs' en local.
+  // Se calcula sola desde la ruta del script, así las redirecciones
+  // funcionan en los dos lados sin apuntar al dominio en vivo.
+  $base = rtrim(dirname($_SERVER['SCRIPT_NAME'] ?? '/index.php'), '/');
+
   // Canónica sin .php: /things-to-do-in-hot-springs.php -> 301 sin .php (también en /es/)
   if (substr($url_param, -4) === '.php') {
       $canon = preg_replace('#\.php$#', '', $url_param);
-      header('Location: https://tiendahotspringsllc.com/' . $canon, true, 301);
+      header('Location: ' . $base . '/' . $canon, true, 301);
       exit;
   }
 
@@ -35,9 +40,9 @@
       $resto_en = preg_replace('#^en/#', '', $url_param);
       $base_en = basename($resto_en);
       if (in_array($base_en, $paginas_en, true)) {
-          header('Location: https://tiendahotspringsllc.com/' . $base_en, true, 301);
+          header('Location: ' . $base . '/' . $base_en, true, 301);
       } else {
-          header('Location: https://tiendahotspringsllc.com/', true, 301);
+          header('Location: ' . $base . '/', true, 301);
       }
       exit;
   }
@@ -54,7 +59,7 @@
 
   // Páginas viejas de la tienda de productos: 301 a la portada nueva
   if (in_array($pagina, ['belleza', 'hogar', 'vida'], true)) {
-      header('Location: https://tiendahotspringsllc.com/', true, 301);
+      header('Location: ' . $base . '/', true, 301);
       exit;
   }
 
@@ -70,12 +75,12 @@
       if (!$es_bot) {
           if (!$is_spanish && preg_match('/^\s*es/i', $accept)) {
               $dest = ($pagina === 'index') ? 'es/' : 'es/' . $pagina;
-              header('Location: https://tiendahotspringsllc.com/' . $dest, true, 302);
+              header('Location: ' . $base . '/' . $dest, true, 302);
               exit;
           }
           if ($is_spanish && preg_match('/^\s*en/i', $accept)) {
               $dest = ($pagina === 'index') ? '' : $pagina;
-              header('Location: https://tiendahotspringsllc.com/' . $dest, true, 302);
+              header('Location: ' . $base . '/' . $dest, true, 302);
               exit;
           }
       }
