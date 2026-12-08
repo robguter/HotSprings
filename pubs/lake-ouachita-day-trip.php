@@ -1,6 +1,9 @@
 <?php
             $meta_title = "Lake Ouachita — Boating, Swimming, Islands & Day Trip from Hot Springs";
             $meta_description = "Lake Ouachita, the cleanest lake in the U.S. and the largest entirely in Arkansas: boating, kayaking, swimming beaches, island picnics and dark night skies, 15 miles from Hot Springs.";
+            $og_image = "https://tiendahotspringsllc.com/images/lago_ouachita.webp";
+            $og_image_width = 1200;
+            $og_image_height = 711;
             $canonical = "https://tiendahotspringsllc.com/lake-ouachita-day-trip";
             $tiene_traduccion = true;
             $data_niche ="";

@@ -1,6 +1,9 @@
 <?php
             $meta_title = "Lago Ouachita — paseos en bote, natación, islas y excursión desde Hot Springs";
             $meta_description = "El lago Ouachita, el lago más limpio de EE. UU. y el más grande dentro de Arkansas: paseos en bote, kayak, playas para nadar, picnic en las islas y cielos nocturnos oscuros, a 15 millas de Hot Springs.";
+            $og_image = "https://tiendahotspringsllc.com/images/lago_ouachita.webp";
+            $og_image_width = 1200;
+            $og_image_height = 711;
             $canonical = "https://tiendahotspringsllc.com/es/lake-ouachita-day-trip";
             $is_spanish = true;
             $tiene_traduccion = true;

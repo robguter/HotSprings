@@ -1,6 +1,9 @@
 <?php
             $meta_title = "Oaklawn: calendario de carreras y casino — carreras de caballos en Hot Springs";
             $meta_description = "Oaklawn en Hot Springs: carreras de caballos en vivo del 27 de noviembre de 2026 al 1 de mayo de 2027, el Arkansas Derby de $1.5 millones el 10 de abril de 2027, casino 24 horas sin humo, hotel y spa.";
+            $og_image = "https://tiendahotspringsllc.com/images/oaklawn.webp";
+            $og_image_width = 1200;
+            $og_image_height = 675;
             $canonical = "https://tiendahotspringsllc.com/es/oaklawn-racing-casino";
             $is_spanish = true;
             $tiene_traduccion = true;

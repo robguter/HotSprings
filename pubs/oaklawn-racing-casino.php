@@ -1,6 +1,9 @@
 <?php
             $meta_title = "Oaklawn Racing Schedule — Horse Races, Stakes & Casino in Hot Springs";
             $meta_description = "Oaklawn in Hot Springs: live Thoroughbred racing Nov 27, 2026–May 1, 2027, the $1.5M Arkansas Derby April 10, 2027, a 24-hour smoke-free casino, hotel and spa.";
+            $og_image = "https://tiendahotspringsllc.com/images/oaklawn.webp";
+            $og_image_width = 1200;
+            $og_image_height = 675;
             $canonical = "https://tiendahotspringsllc.com/oaklawn-racing-casino";
             $tiene_traduccion = true;
             $data_niche ="";

@@ -20,6 +20,12 @@
     }
     $data_niche = isset($data_niche) && !empty($data_niche) ? $data_niche : "";
 
+    // Imagen para compartir / miniatura en buscadores: cada guía pone la suya ($og_image).
+    // Si la página no pone una, queda la genérica del sitio.
+    $og_imagen       = isset($og_image) ? $og_image : "https://tiendahotspringsllc.com/images/og-hot-springs.jpg";
+    $og_imagen_ancho = isset($og_image_width) ? (int)$og_image_width : 1200;
+    $og_imagen_alto  = isset($og_image_height) ? (int)$og_image_height : 630;
+
     // hreflang en / es / x-default (solo en páginas con las dos versiones)
     if ($is_spanish) {
         $hreflang_es = $url_canonica;
@@ -98,13 +104,13 @@
         <meta property="og:description" content="<?php echo htmlspecialchars($desc_pagina); ?>">
         <meta property="og:url" content="<?php echo $url_canonica; ?>">
         <meta property="og:locale" content="<?php echo $og_locale; ?>">
-        <meta property="og:image" content="https://tiendahotspringsllc.com/images/og-hot-springs.jpg">
-        <meta property="og:image:width" content="1200">
-        <meta property="og:image:height" content="630">
+        <meta property="og:image" content="<?php echo $og_imagen; ?>">
+        <meta property="og:image:width" content="<?php echo $og_imagen_ancho; ?>">
+        <meta property="og:image:height" content="<?php echo $og_imagen_alto; ?>">
         <meta name="twitter:card" content="summary_large_image">
         <meta name="twitter:title" content="<?php echo htmlspecialchars($titulo_pagina); ?>">
         <meta name="twitter:description" content="<?php echo htmlspecialchars($desc_pagina); ?>">
-        <meta name="twitter:image" content="https://tiendahotspringsllc.com/images/og-hot-springs.jpg">
+        <meta name="twitter:image" content="<?php echo $og_imagen; ?>">
 
         <link rel="icon" type="image/x-icon" href="/images/favicon.ico">
         <link rel="preconnect" href="https://fonts.googleapis.com">
