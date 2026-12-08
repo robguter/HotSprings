@@ -1,6 +1,9 @@
 <?php
             $meta_title = "Los mejores restaurantes de Hot Springs, Arkansas — dónde comer";
             $meta_description = "Dónde comer en Hot Springs, Arkansas: barbacoa en McClard's desde 1928, el Ohio Club en Central Avenue, cerveza con agua termal en Superior Bathhouse Brewery y más.";
+            $og_image = "https://tiendahotspringsllc.com/images/calle_central.webp";
+            $og_image_width = 1000;
+            $og_image_height = 563;
             $canonical = "https://tiendahotspringsllc.com/es/best-restaurants-in-hot-springs";
             $is_spanish = true;
             $tiene_traduccion = true;
@@ -34,7 +37,7 @@
             <div class="wrap">
                 <div class="columna-texto">
                     <span class="subtitulo-superior">Hot Springs, Arkansas — Guía de viaje</span>
-                    <h1 class="titulo-principal">Dónde comer en Hot Springs</h1>
+                    <h1 class="titulo-principal">Los mejores restaurantes de Hot Springs, Arkansas</h1>
 
                     <p class="descripcion-corta">
                         Hot Springs es un centro pequeño, y casi todas sus mejores mesas están a unas
