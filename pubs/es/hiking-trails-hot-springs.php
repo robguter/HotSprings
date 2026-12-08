@@ -1,6 +1,9 @@
 <?php
-            $meta_title = "Senderos del Parque Nacional de Hot Springs — 26 millas de senderos gratis";
+            $meta_title = "Senderismo en Hot Springs — 26 millas de senderos gratis en el Parque Nacional";
             $meta_description = "26 millas de senderos gratis en el Parque Nacional de Hot Springs: el Grand Promenade, Goat Rock, el monte Hot Springs, Gulpha Gorge y el Sunset Trail de 10 millas.";
+            $og_image = "https://tiendahotspringsllc.com/images/sendero_bosque.webp";
+            $og_image_width = 1000;
+            $og_image_height = 563;
             $canonical = "https://tiendahotspringsllc.com/es/hiking-trails-hot-springs";
             $is_spanish = true;
             $tiene_traduccion = true;

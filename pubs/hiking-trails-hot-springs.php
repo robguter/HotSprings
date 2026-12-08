@@ -1,6 +1,9 @@
 <?php
             $meta_title = "Hiking Trails in Hot Springs National Park — 26 Miles of Free Trails";
             $meta_description = "26 miles of free hiking trails in Hot Springs National Park: the Grand Promenade, Goat Rock, Hot Springs Mountain, Gulpha Gorge and the 10-mile Sunset Trail.";
+            $og_image = "https://tiendahotspringsllc.com/images/sendero_bosque.webp";
+            $og_image_width = 1000;
+            $og_image_height = 563;
             $canonical = "https://tiendahotspringsllc.com/hiking-trails-hot-springs";
             $tiene_traduccion = true;
             $data_niche ="";
