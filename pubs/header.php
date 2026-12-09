@@ -195,6 +195,18 @@
         <script type="application/ld+json"><?php echo json_encode($schema_graph, JSON_UNESCAPED_SLASHES | JSON_UNESCAPED_UNICODE); ?></script>
 
         <!-- End Meta Pixel Code -->
+
+        <!-- Travelpayouts Drive -->
+        <script nowprocket data-noptimize="1" data-cfasync="false" data-wpfc-render="false" seraph-accel-crit="1" data-no-defer="1" data-cmp-ab="2">
+          (function () {
+              var script = document.createElement("script");
+              script.async = 1;
+              script.setAttribute("data-cmp-ab","2");
+              script.src = 'https://emrld.ltd/NjE0NDU0.js?t=614454';
+              document.head.appendChild(script);
+          })();
+        </script>
+        <!-- End Travelpayouts Drive -->
     </head>
     <body data-niche="<?php echo $data_niche; ?>">
 
